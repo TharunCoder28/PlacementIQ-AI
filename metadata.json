@@ -1,0 +1,6 @@
+{
+  "name": "PlacementIQ AI",
+  "description": "From Resume to Recruitment. Your AI Career Partner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
